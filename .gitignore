@@ -20,5 +20,6 @@
 !systems/**/*
 
 !.gitignore
+!LICENSE
 !link.py
 !readme.md
