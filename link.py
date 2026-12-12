@@ -16,10 +16,12 @@ def main() -> None:
         int(input("\nSelect System: "))
     ])
 
+    linkGlobal(input("\nWho are you, local user: "))
+
     return#main
 
 def linkSystem(system: str) -> None:
-    print(f"\nCreating symlinks for {system}...\n")
+    print(f"\nCreating symlinks for {system}...")
 
     for program in os.scandir(parent:= f"systems/{system}"):
         for entry in os.scandir(f"{parent}/{program.name}"):
@@ -29,6 +31,17 @@ def linkSystem(system: str) -> None:
             )
 
     return#link
+
+def linkGlobal(user: str) -> None:
+    print(f"\nCreating symlinks for {user}...")
+
+    for program in os.scandir("global"):
+        createSymlink (
+            f"{os.getcwd()}/global/{program.name}",
+            f"/home/{user}/.config/{program.name}"
+        )
+
+    return#linkGlobal
 
 def createSymlink(target: str, link: str) -> None:
     if os.path.exists(link):
