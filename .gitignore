@@ -9,7 +9,10 @@
 !global/hypr/
 !global/hypr/hyprland.lua
 !global/hypr/keybinds.lua
+!global/hypr/layers.lua
+!global/hypr/misc.lua
 !global/hypr/programs.lua
+!global/hypr/window_rules.lua
 
 !systems/
 !systems/**/*
