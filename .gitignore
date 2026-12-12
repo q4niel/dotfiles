@@ -6,4 +6,10 @@
 !.github/workflows/
 !.github/workflows/gitlab_mirror.yml
 
+!global/
+!global/**/*
+
+!systems/
+!systems/**/*
+
 !readme.md
