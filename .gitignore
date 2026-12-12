@@ -16,6 +16,9 @@
 !global/hypr/programs.lua
 !global/hypr/window_rules.lua
 
+!res/
+!res/**/*
+
 !systems/
 !systems/**/*
 
