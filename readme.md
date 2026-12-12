@@ -1,3 +1,10 @@
-# My dotfiles for Artix (runit) Linux
+<div align="center">
 
-<img title="Daniel Moment" src="https://github.com/q4niel/dotfiles/blob/5fed33db8831f3d4f93ff8eb6692e853400a8b54/res/daniel_moment.png">
+<picture>
+  <img title="Daniel Moment" width="150" src="https://github.com/q4niel/dotfiles/blob/02ebb09419f56a972ba75d7e712c273c212e876e/res/daniel_moment.png">
+</picture>
+
+# My dotfiles I guess
+**Made for Artix ***(runit)*** Linux**
+
+</div>
