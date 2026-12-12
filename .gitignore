@@ -1,7 +1,5 @@
 *
 
-!.gitignore
-
 !.github/
 !.github/workflows/
 !.github/workflows/gitlab_mirror.yml
@@ -12,4 +10,6 @@
 !systems/
 !systems/**/*
 
+!.gitignore
+!link.py
 !readme.md
