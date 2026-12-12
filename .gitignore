@@ -7,6 +7,7 @@
 !global/
 
 !global/hypr/
+!global/hypr/_on_link.sh
 !global/hypr/hyprland.lua
 !global/hypr/juice.lua
 !global/hypr/keybinds.lua

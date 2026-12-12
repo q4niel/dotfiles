@@ -37,9 +37,12 @@ def linkGlobal(user: str) -> None:
 
     for program in os.scandir("global"):
         createSymlink (
-            f"{os.getcwd()}/global/{program.name}",
+            absProg:= f"{os.getcwd()}/global/{program.name}",
             f"/home/{user}/.config/{program.name}"
         )
+
+        if os.path.exists(onLink:= f"{absProg}/_on_link.sh"):
+            subprocess.run(["sh", onLink])
 
     return#linkGlobal
 
