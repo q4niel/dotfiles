@@ -5,7 +5,11 @@
 !.github/workflows/gitlab_mirror.yml
 
 !global/
-!global/**/*
+
+!global/hypr/
+!global/hypr/hyprland.lua
+!global/hypr/keybinds.lua
+!global/hypr/programs.lua
 
 !systems/
 !systems/**/*
