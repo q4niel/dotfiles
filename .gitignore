@@ -8,6 +8,7 @@
 
 !global/hypr/
 !global/hypr/hyprland.lua
+!global/hypr/juice.lua
 !global/hypr/keybinds.lua
 !global/hypr/layers.lua
 !global/hypr/misc.lua
