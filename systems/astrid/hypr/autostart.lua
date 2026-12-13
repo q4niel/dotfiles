@@ -9,4 +9,6 @@ hl.on("hyprland.start", function()
 
     hl.exec_cmd("xdg-desktop-portal-hyprland")
     hl.exec_cmd("xdg-desktop-portal")
+
+    hl.exec_cmd("hyprpaper")
 end)
