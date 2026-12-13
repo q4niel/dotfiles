@@ -7,4 +7,7 @@
 # My dotfiles I guess
 **Made for Artix ***(runit)*** Linux**
 
+[![Artix Linux](https://img.shields.io/badge/Artix_Linux-blue?logo=artixlinux)](https://artixlinux.org)
+[![Hyprland](https://img.shields.io/badge/Hyprland-blue?logo=hyprland)](https://hypr.land)
+
 </div>
